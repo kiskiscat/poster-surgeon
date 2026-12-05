@@ -2,6 +2,8 @@
 
 Give a struggling gig poster three considered edits.
 
+[Open the live demo](https://kiskiscat.github.io/poster-surgeon/)
+
 ![Poster Surgeon running in Chromium](docs/preview.png)
 
 ## Repair the proof
